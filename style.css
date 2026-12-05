@@ -734,3 +734,6 @@ body {
         height: 18px;
     }
 }
+.draft-note {
+    color: #85501b;
+}

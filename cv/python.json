@@ -1,0 +1,135 @@
+{
+  "pdf": "Dang_Anh_Van_Fullstack_Developer_CV.pdf",
+  "headline": [
+    "Senior Fullstack Developer",
+    "TypeScript · Python · Java"
+  ],
+  "summary": "Senior software engineer with <strong>7 years of experience</strong> delivering web applications and distributed systems across <strong>healthcare, pharmaceutical logistics, and fintech</strong>. Fullstack skill set spanning TypeScript, Python, Next.js, React, and NestJS, backed by deep Java/Spring Boot expertise. Experienced in REST API integration, PostgreSQL optimization, event-driven payment processing, LLM integration, and AWS deployment. Owns complex modules end-to-end and collaborates with international clients and cross-functional teams.",
+  "skills": [
+    {
+      "label": "Fullstack & Languages",
+      "items": [
+        "TypeScript",
+        "Python",
+        "Next.js",
+        "React",
+        "NestJS",
+        "FastAPI",
+        "Pydantic",
+        "Java 8/11/17/21"
+      ]
+    },
+    {
+      "label": "Backend & Architecture",
+      "items": [
+        "Spring Boot",
+        "Spring Cloud",
+        "Microservices",
+        "EDA",
+        "CQRS",
+        "RESTful APIs",
+        "API Gateway",
+        "Design Pattern",
+        "DDD",
+        "Hexagonal"
+      ]
+    },
+    {
+      "label": "Messaging & Streaming",
+      "items": [
+        "Apache Kafka",
+        "Rabbitmq"
+      ]
+    },
+    {
+      "label": "Data & Persistence",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "Oracle",
+        "MongoDB",
+        "DynamoDB",
+        "Elasticsearch",
+        "Redis",
+        "Query Optimization"
+      ]
+    },
+    {
+      "label": "Cloud & DevOps",
+      "items": [
+        "GitHub Actions",
+        "AWS (EC2, S3, RDS, Lambda, ...)",
+        "Docker",
+        "CI/CD",
+        "Jenkins",
+        "GitLab CI"
+      ]
+    },
+    {
+      "label": "Observability & Reliability",
+      "items": [
+        "ELK Stack",
+        "Prometheus",
+        "Grafana",
+        "OpenTelemetry",
+        "Jaeger and Zipkin",
+        "Circuit Breaker",
+        "Resilience4j"
+      ]
+    },
+    {
+      "label": "Security",
+      "items": [
+        "OAuth2",
+        "JWT",
+        "Keycloak",
+        "IDP: Okta / Auth0"
+      ]
+    },
+    {
+      "label": "Testing & Quality",
+      "items": [
+        "JUnit",
+        "Mockito",
+        "API Testing",
+        "Sonarqube"
+      ]
+    },
+    {
+      "label": "Web & Integrations",
+      "items": [
+        "LLM Integration",
+        "Payment Integration",
+        "WebSocket",
+        "API Integration"
+      ]
+    }
+  ],
+  "projects": {
+    "zlp": {
+      "stack": "Next.js · Python · FastAPI · Pydantic · Java 17 · Spring Boot · Kafka · PostgreSQL · MongoDB · Auth0 · AWS",
+      "extraBullet": {
+        "after": 4,
+        "text": "Developed Python/FastAPI endpoints for warehouse status summaries and LLM-assisted operational insights, using Pydantic for request and response validation.",
+        "draftNote": "Draft: Python, FastAPI and Pydantic use in this project requires verification."
+      }
+    },
+    "payment-gateway": {
+      "stack": "Java 17 · Spring Boot · Python · Kafka · PostgreSQL · Redis · Docker · AWS",
+      "extraBullet": {
+        "after": 3,
+        "text": "Developed Python scripts to reconcile transaction records in PostgreSQL, identify settlement discrepancies, and generate operational reports.",
+        "draftNote": "Draft: Python reconciliation work in this project requires verification."
+      }
+    },
+    "zac": {
+      "stack": "NestJS · Java · Spring Boot · Kafka · PostgreSQL · MongoDB · Elasticsearch · Redis · AWS"
+    },
+    "mrbs": {
+      "stack": "React · WebSocket · Java · Spring Boot · MySQL"
+    },
+    "payment-middleware": {
+      "stack": "NestJS · Java · Spring Boot · Oracle · Redis"
+    }
+  }
+}

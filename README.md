@@ -1,62 +1,39 @@
-# Personal resume (GitHub Pages)
+# Dang Anh Van's CVs on GitHub Pages
 
-Static resume for **Dang Anh Van** - two-column layout, responsive, and a **vector PDF** generated from the same HTML/CSS (Chromium print pipeline, not canvas screenshots).
+The Java and Python/Fullstack CVs use one HTML template, shared screen and print styles, and the same Playwright build.
 
-**Live site:** [https://davan1802-tech.github.io](https://davan1802-tech.github.io)
+| URL | CV |
+| --- | --- |
+| `/` | Java, always published |
+| `/java/` | Java, controlled by `java.enabled` |
+| `/python/` | Python/Fullstack, controlled by `python.enabled` |
 
-## Features
+The root download remains `/Dang_Anh_Van_Java_Developer_CV.pdf`. Each subpage serves its own local PDF link. Python project claims that still need verification show a draft note in both HTML and PDF.
 
-- Single-page CV: `index.html` + `style.css`
-- **Download PDF** - real text in the PDF (selectable / editable in typical PDF tools)
-- **Print / PDF typography** - slightly larger fonts under `@media print` than on screen
-- **GitHub Actions** - on push to `main`, installs Playwright, runs `npm run pdf`, deploys `index.html`, `style.css`, and `Dang_Anh_Van_Java_Developer_CV.pdf` to Pages
+## Edit a CV
 
-## Tech stack
+- Edit `cv/template.html` for the layout, contact details, certifications, or education.
+- Edit `cv/experience.json` for shared roles, project descriptions, and accomplishments.
+- Edit `cv/java.json` or `cv/python.json` for titles, summaries, skills, and project-specific changes. A project's `extraBullet.after` is the number of shared bullets to place before the extra bullet. Add a `draftNote` to that bullet while its claim is being verified.
+- Edit `style.css` for shared web and print styling.
 
-- HTML5, CSS3 (no UI framework)
-- System fonts (Georgia, Helvetica Neue, etc.)
-- [Playwright](https://playwright.dev/) (Chromium) - dev dependency for `npm run pdf` only
+The Python CV targets a TypeScript/Python fullstack role. Verify the project-specific FastAPI/Pydantic usage in ZLP and Python reconciliation work in Digital Payment Gateway before applying. The seven years stated in the CV refers to overall software engineering experience.
 
-## Local preview
+## Build and preview
 
-1. Clone the repo.
-2. Open `index.html` in a browser (double-click or a local static server, etc.).
+Use Node.js 20 or newer.
 
-The download link points to `Dang_Anh_Van_Java_Developer_CV.pdf`. If that file is missing, generate it (below).
-
-## Regenerate the CV PDF
-
-Requires **Node.js 18+** (CI uses 20).
-
-```bash
+```sh
 npm ci
 npx playwright install chromium
-npm run pdf
+npm run build
+python3 -m http.server 8000 --directory _site
 ```
 
-This runs `scripts/generate-pdf.mjs`, opens `index.html` with **print** media, and writes `Dang_Anh_Van_Java_Developer_CV.pdf` next to `index.html`.
+Open `http://localhost:8000/`, `/java/`, or `/python/`. The build regenerates `_site` from scratch, including selectable-text A4 PDFs. `npm run pdf` runs the same build. To use an installed Chrome, run `PLAYWRIGHT_CHANNEL=chrome npm run build`.
 
-On Windows, close the PDF if it is open - otherwise the write step can fail with `EBUSY`.
+## Publish or turn off a CV
 
-## Deploy
+In `cv.config.json`, set the variant's `enabled` to `true` or `false`. Both start enabled. The GitHub Actions workflow builds and deploys `_site` on pushes to `main` and can also run manually. Use **GitHub Actions** as the Pages source.
 
-Push to **`main`**. Workflow: [.github/workflows/static.yml](.github/workflows/static.yml) (build PDF, stage `_site`, deploy to GitHub Pages).
-
-## Repository layout
-
-| Path | Role |
-|------|------|
-| `index.html` | CV markup |
-| `style.css` | Screen + print styles |
-| `Dang_Anh_Van_Java_Developer_CV.pdf` | Built CV (optional commit; CI rebuilds) |
-| `package.json` | npm script `pdf` |
-| `package-lock.json` | Lockfile for CI `npm ci` |
-| `scripts/generate-pdf.mjs` | Playwright to PDF |
-| `.github/workflows/static.yml` | Pages deploy + PDF build |
-| `README.md` | This file |
-
-`node_modules/` is gitignored; install locally with `npm ci`.
-
-## Editing content
-
-Change **`index.html`** and **`style.css`**, then run **`npm run pdf`** and commit the updated PDF if you want the download on raw clones to match without waiting for CI.
+After deployment, a disabled subpage and its PDF URL return 404. The root Java page and root PDF stay available. Files and history in the public Git repository remain accessible.
