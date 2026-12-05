@@ -1,0 +1,19 @@
+{
+  "pdf": "Dang_Anh_Van_Java_Application_Support_CV.pdf",
+  "compactPrint": true,
+  "leadingProjects": {
+    "fpt-software": [
+      {
+        "id": "pruds",
+        "name": "Pruds – Insurance BFF Services",
+        "description": "Insurance backend-for-frontend (BFF) services supporting local business units across Thailand, Vietnam, Malaysia, and Indonesia.",
+        "stack": "Java · Kotlin · Spring · Oracle · Flutter (mobile client)",
+        "bullets": [
+          "Developed BFF features for claims, client, policy, agent, and survey services. Implemented request validation and input logging before forwarding requests to the appropriate local business unit.",
+          "Provided L3 production support, working with TechOps (L2) to assess incident severity (S4–S1) and investigate issues using Google Cloud Logging, Sentry, and Dynatrace.",
+          "Performed root cause analysis by checking application behavior against CIM specifications for logic issues and routing data issues to local business units for further investigation. Coordinated incident resolution with the teams involved."
+        ]
+      }
+    ]
+  }
+}

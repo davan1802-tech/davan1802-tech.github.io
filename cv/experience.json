@@ -1,5 +1,6 @@
 [
   {
+    "id": "fpt-software",
     "role": "Java Backend Developer",
     "date": "Oct 2021 – Present",
     "company": "FPT Software · Hanoi, Vietnam",
@@ -42,6 +43,7 @@
     ]
   },
   {
+    "id": "cmc-global",
     "role": "Java Web Developer",
     "date": "Jan 2019 – Sep 2021",
     "company": "CMC Global · Hanoi, Vietnam",

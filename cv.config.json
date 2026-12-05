@@ -2,6 +2,10 @@
   "java": {
     "enabled": true
   },
+  "java-support": {
+    "enabled": true,
+    "extends": "java"
+  },
   "python": {
     "enabled": true
   }
