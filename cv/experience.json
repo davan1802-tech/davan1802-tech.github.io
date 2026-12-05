@@ -1,0 +1,83 @@
+[
+  {
+    "role": "Java Backend Developer",
+    "date": "Oct 2021 – Present",
+    "company": "FPT Software · Hanoi, Vietnam",
+    "projects": [
+      {
+        "name": "ZLP – Pharmaceutical Warehouse Tracking System",
+        "description": "A web application for a leading pharmaceutical healthcare provider in Asia, enabling warehouse staff to monitor item status, scan and link packs to cartons/pallets, track movement history, and relocate items across warehouse locations.",
+        "stack": "Java 17 · Spring Boot · Kafka · PostgreSQL · MongoDB · Auth0 · AWS · Next.js",
+        "bullets": [
+          "Architected and delivered backend microservices for real-time package tracking across multi-warehouse pharmaceutical supply chains.",
+          "Designed and documented REST APIs processing high-frequency warehouse scanning events, reducing downstream processing latency.",
+          "Optimized complex database queries across PostgreSQL and MongoDB, significantly improving item lookup and inventory reporting speed.",
+          "Led sprint planning, feature breakdown, and effort estimation for a cross-functional development team."
+        ],
+        "id": "zlp"
+      },
+      {
+        "name": "Parkway O2 – Healthcare Insurance Claim Processing Platform",
+        "description": "Built for Asia's largest private healthcare group, O2R connects clinics with patients and manages end-to-end insurance workflows — from claim creation and verification through adjudication to payment settlement.",
+        "stack": "Java 17 · Spring Boot 3 · Oracle · Angular · AWS",
+        "bullets": [
+          "Maintained and enhanced backend services governing the full patient claim lifecycle — submission, verification, adjudication, and payment.",
+          "Optimized critical API endpoints handling large insurance claim datasets, improving throughput and response times under peak load.",
+          "Improved system stability by refactoring legacy service layers and eliminating recurring production issues."
+        ],
+        "id": "parkway-o2"
+      },
+      {
+        "name": "Digital Payment Gateway Platform",
+        "description": "A high-throughput payment gateway serving financial institutions, handling online payment authorization, real-time transaction processing, and end-of-day reconciliation at scale.",
+        "stack": "Java 17 · Spring Boot · Kafka · PostgreSQL · Redis · Docker · AWS",
+        "bullets": [
+          "Designed and implemented APIs for payment authorization, settlement, and transaction reconciliation serving financial institutions.",
+          "Built an event-driven transaction processing pipeline using Apache Kafka, enabling reliable asynchronous settlement at scale.",
+          "Engineered idempotent payment processing logic to guarantee exactly-once transaction consistency and prevent duplicate charges.",
+          "Tuned database queries and Redis caching strategies to sustain performance under high-volume concurrent transaction loads."
+        ],
+        "id": "payment-gateway"
+      }
+    ]
+  },
+  {
+    "role": "Java Web Developer",
+    "date": "Jan 2019 – Sep 2021",
+    "company": "CMC Global · Hanoi, Vietnam",
+    "projects": [
+      {
+        "name": "ZAC – NFT Game Asset Management Platform",
+        "description": "Developed for a Hong Kong-based blockchain gaming company, ZAC is a backend platform allowing players to manage in-game accounts, items, gift codes, and NFT assets across multiple game titles.",
+        "stack": "Java · Spring Boot · NestJS · Kafka · PostgreSQL · MongoDB · Elasticsearch · Redis · AWS",
+        "bullets": [
+          "Developed backend APIs enabling players to manage digital game assets and account data on a blockchain-integrated platform.",
+          "Optimized API performance and Elasticsearch indexing strategies to handle high concurrency from a large global player base.",
+          "Acted as a key liaison between the engineering team and international clients to clarify business requirements and deliver on time."
+        ],
+        "id": "zac"
+      },
+      {
+        "name": "MRBS – Enterprise Meeting Room Booking System",
+        "description": "An internal web application enabling company staff to reserve meeting rooms, manage office devices and assets, and view real-time room availability across multiple floors and locations.",
+        "stack": "Java · Spring Boot · ReactJS · MySQL · WebSocket",
+        "bullets": [
+          "Designed normalized database schema and full backend architecture from scratch for a corporate resource scheduling platform.",
+          "Implemented real-time room availability updates via WebSocket, eliminating double-booking conflicts across office locations."
+        ],
+        "id": "mrbs"
+      },
+      {
+        "name": "Payment Middleware Integration Service",
+        "description": "A middleware layer bridging mobile applications with multiple third-party payment providers, ensuring secure transaction routing, error handling, and consistent payment processing across channels.",
+        "stack": "Java · Spring Boot · NestJS · Oracle · Redis",
+        "bullets": [
+          "Implemented secure payment request processing APIs integrating mobile applications with multiple external payment providers.",
+          "Diagnosed and resolved critical production transaction failures, restoring service reliability and minimizing financial risk.",
+          "Conducted systematic peer code reviews to enforce engineering standards and reduce defect rates."
+        ],
+        "id": "payment-middleware"
+      }
+    ]
+  }
+]

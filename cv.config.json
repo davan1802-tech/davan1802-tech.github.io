@@ -1,0 +1,8 @@
+{
+  "java": {
+    "enabled": true
+  },
+  "python": {
+    "enabled": true
+  }
+}
