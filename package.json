@@ -4,9 +4,16 @@
   "description": "Resume site; builds static HTML and vector PDFs for GitHub Pages.",
   "scripts": {
     "build": "node scripts/generate-pdf.mjs",
-    "pdf": "npm run build"
+    "pdf": "npm run build",
+    "lint": "eslint . --max-warnings 0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run lint && npm run format:check"
   },
   "devDependencies": {
-    "playwright": "^1.50.0"
+    "@eslint/js": "10.0.1",
+    "eslint": "10.16.0",
+    "playwright": "^1.50.0",
+    "prettier": "3.10.2"
   }
 }

@@ -1,8 +1,6 @@
 {
   "pdf": "Dang_Anh_Van_Java_Developer_CV.pdf",
-  "headline": [
-    "Senior Java Backend Developer"
-  ],
+  "headline": ["Senior Java Backend Developer"],
   "summary": "Results-driven Senior Java Backend Developer with <strong>7 years of experience</strong> architecting and delivering high-throughput distributed systems across <strong>healthcare, pharmaceutical logistics, and fintech</strong> domains. Deep expertise in event-driven architecture with Kafka, microservices design, and cloud-native deployment on AWS. Proven track record of owning complex modules end-to-end, driving API performance improvements, and mentoring junior engineers. Currently targeting a <strong>Senior or Technical Lead role</strong> to spearhead backend architecture decisions and scale robust, production-grade systems.",
   "skills": [
     {
@@ -23,10 +21,7 @@
     },
     {
       "label": "Messaging & Streaming",
-      "items": [
-        "Apache Kafka",
-        "Rabbitmq"
-      ]
+      "items": ["Apache Kafka", "Rabbitmq"]
     },
     {
       "label": "Data & Persistence",
@@ -66,30 +61,15 @@
     },
     {
       "label": "Security",
-      "items": [
-        "OAuth2",
-        "JWT",
-        "Keycloak",
-        "IDP: Okta / Auth0"
-      ]
+      "items": ["OAuth2", "JWT", "Keycloak", "IDP: Okta / Auth0"]
     },
     {
       "label": "Testing & Quality",
-      "items": [
-        "JUnit",
-        "Mockito",
-        "API Testing",
-        "Sonarqube"
-      ]
+      "items": ["JUnit", "Mockito", "API Testing", "Sonarqube"]
     },
     {
       "label": "Frontend (Supporting)",
-      "items": [
-        "Next.js",
-        "ReactJS",
-        "WebSocket",
-        "API Integration"
-      ]
+      "items": ["Next.js", "ReactJS", "WebSocket", "API Integration"]
     }
   ],
   "projects": {

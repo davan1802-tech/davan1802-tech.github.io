@@ -1,123 +1,120 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>{{title}}</title>
-    <link rel="stylesheet" href="{{css}}"/>
-</head>
-<body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>{{title}}</title>
+        <link rel="stylesheet" href="{{css}}" />
+    </head>
+    <body class="{{bodyClass}}">
+        <!-- ── Download: vector PDF built from HTML/CSS (see npm run pdf) ── -->
+        <a
+            class="download-btn"
+            href="{{pdfUrl}}"
+            download="{{pdf}}"
+            title="Vector PDF (real text). Regenerate locally with: npm run build"
+        >
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z" />
+            </svg>
+            Download PDF
+            <span class="btn-hint">{{pdf}}</span>
+        </a>
 
-<!-- ── Download: vector PDF built from HTML/CSS (see npm run pdf) ── -->
-<a class="download-btn" href="{{pdf}}"
-   download="{{pdf}}"
-   title="Vector PDF (real text). Regenerate locally with: npm run build">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/>
-    </svg>
-    Download PDF
-    <span class="btn-hint">{{pdf}}</span>
-</a>
-
-<div class="page">
-
-    <!-- ══════════ SIDEBAR ══════════ -->
-    <aside class="sidebar">
-
-        <!-- Name & Title -->
-        <div>
-            <div class="sidebar-name">Dang Anh Van</div>
-            <div class="sidebar-title">{{headline}}</div>
-            <div class="sidebar-divider" style="margin-top:3mm;"></div>
-        </div>
-
-        <!-- Contact -->
-        <div>
-            <div class="sidebar-section-title">Contact</div>
-            <ul class="contact-list">
-                <li>
-                    <span class="label">Location</span>
-                    Hanoi, Vietnam
-                </li>
-                <li>
-                    <span class="label">Phone</span>
-                    (+84) 373-273-121
-                </li>
-                <li>
-                    <span class="label">Email</span>
-                    davan.1802@gmail.com
-                </li>
-                <li>
-                    <span class="label">GitHub</span>
-                    github.com/vanpersieyolo
-                </li>
-            </ul>
-        </div>
-
-        <!-- Technical Skills -->
-        <div>
-            <div class="sidebar-section-title">Technical Skills</div>
-
-            {{skills}}
-        </div>
-
-        <!-- Certifications -->
-        <div>
-            <div class="sidebar-section-title">Certifications</div>
-            <ul class="cert-list">
-                <li>
-                    AWS Certified Solutions Architect – Associate
-                    <span class="cert-year">2024</span>
-                </li>
-                <li>
-                    EnglishScore British Council – 459
-                    <span class="cert-year">2024</span>
-                </li>
-                <li>
-                    Mendix Rapid Developer
-                    <span class="cert-year">2024</span>
-                </li>
-                <li>
-                    HSK Level 3 – Chinese Proficiency
-                    <span class="cert-year">2025</span>
-                </li>
-            </ul>
-        </div>
-
-    </aside>
-
-    <!-- ══════════ MAIN ══════════ -->
-    <main class="main">
-
-        <!-- SUMMARY -->
-        <section>
-            <div class="section-header">Professional Summary</div>
-            <p class="summary-text">{{summary}}</p>
-        </section>
-
-        <!-- EXPERIENCE -->
-        <section>
-            <div class="section-header">Professional Experience</div>
-
-            {{experience}}
-        </section>
-
-        <!-- EDUCATION -->
-        <section>
-            <div class="section-header">Education</div>
-            <div class="edu-block">
+        <div class="page">
+            <!-- ══════════ SIDEBAR ══════════ -->
+            <aside class="sidebar">
+                <!-- Name & Title -->
                 <div>
-                    <div class="edu-degree">Engineer's Degree</div>
-                    <div class="edu-field">Automotive Technology</div>
-                    <div class="edu-school">University of Transport and Communications, Hanoi</div>
+                    <div class="sidebar-name">Dang Anh Van</div>
+                    <div class="sidebar-title">{{headline}}</div>
+                    <div class="sidebar-divider" style="margin-top: 3mm"></div>
                 </div>
-                <div class="edu-date">2019 – 2022</div>
-            </div>
-        </section>
 
-    </main>
-</div>
+                <!-- Contact -->
+                <div>
+                    <div class="sidebar-section-title">Contact</div>
+                    <ul class="contact-list">
+                        <li>
+                            <span class="label">Location</span>
+                            Hanoi, Vietnam
+                        </li>
+                        <li>
+                            <span class="label">Phone</span>
+                            (+84) 373-273-121
+                        </li>
+                        <li>
+                            <span class="label">Email</span>
+                            davan.1802@gmail.com
+                        </li>
+                        <li>
+                            <span class="label">GitHub</span>
+                            github.com/vanpersieyolo
+                        </li>
+                    </ul>
+                </div>
 
-</body>
+                <!-- Technical Skills -->
+                <div>
+                    <div class="sidebar-section-title">Technical Skills</div>
+
+                    {{skills}}
+                </div>
+
+                <!-- Certifications -->
+                <div>
+                    <div class="sidebar-section-title">Certifications</div>
+                    <ul class="cert-list">
+                        <li>
+                            AWS Certified Solutions Architect – Associate
+                            <span class="cert-year">2024</span>
+                        </li>
+                        <li>
+                            EnglishScore British Council – 459
+                            <span class="cert-year">2024</span>
+                        </li>
+                        <li>
+                            Mendix Rapid Developer
+                            <span class="cert-year">2024</span>
+                        </li>
+                        <li>
+                            HSK Level 3 – Chinese Proficiency
+                            <span class="cert-year">2025</span>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- ══════════ MAIN ══════════ -->
+            <main class="main">
+                <!-- SUMMARY -->
+                <section>
+                    <div class="section-header">Professional Summary</div>
+                    <p class="summary-text">{{summary}}</p>
+                </section>
+
+                <!-- EXPERIENCE -->
+                <section>
+                    <div class="section-header">Professional Experience</div>
+
+                    {{experience}}
+                </section>
+
+                <!-- EDUCATION -->
+                <section>
+                    <div class="section-header">Education</div>
+                    <div class="edu-block">
+                        <div>
+                            <div class="edu-degree">Engineer's Degree</div>
+                            <div class="edu-field">Automotive Technology</div>
+                            <div class="edu-school">
+                                University of Transport and Communications, Hanoi
+                            </div>
+                        </div>
+                        <div class="edu-date">2019 – 2022</div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </body>
 </html>

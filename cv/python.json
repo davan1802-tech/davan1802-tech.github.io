@@ -1,9 +1,6 @@
 {
   "pdf": "Dang_Anh_Van_Fullstack_Developer_CV.pdf",
-  "headline": [
-    "Senior Fullstack Developer",
-    "TypeScript · Python · Java"
-  ],
+  "headline": ["Senior Fullstack Developer", "TypeScript · Python · Java"],
   "summary": "Senior software engineer with <strong>7 years of experience</strong> delivering web applications and distributed systems across <strong>healthcare, pharmaceutical logistics, and fintech</strong>. Fullstack skill set spanning TypeScript, Python, Next.js, React, and NestJS, backed by deep Java/Spring Boot expertise. Experienced in REST API integration, PostgreSQL optimization, event-driven payment processing, LLM integration, and AWS deployment. Owns complex modules end-to-end and collaborates with international clients and cross-functional teams.",
   "skills": [
     {
@@ -36,10 +33,7 @@
     },
     {
       "label": "Messaging & Streaming",
-      "items": [
-        "Apache Kafka",
-        "Rabbitmq"
-      ]
+      "items": ["Apache Kafka", "Rabbitmq"]
     },
     {
       "label": "Data & Persistence",
@@ -79,41 +73,21 @@
     },
     {
       "label": "Security",
-      "items": [
-        "OAuth2",
-        "JWT",
-        "Keycloak",
-        "IDP: Okta / Auth0"
-      ]
+      "items": ["OAuth2", "JWT", "Keycloak", "IDP: Okta / Auth0"]
     },
     {
       "label": "Testing & Quality",
-      "items": [
-        "JUnit",
-        "Mockito",
-        "API Testing",
-        "Sonarqube"
-      ]
+      "items": ["JUnit", "Mockito", "API Testing", "Sonarqube"]
     },
     {
       "label": "Web & Integrations",
-      "items": [
-        "LLM Integration",
-        "Payment Integration",
-        "WebSocket",
-        "API Integration"
-      ]
+      "items": ["LLM Integration", "Payment Integration", "WebSocket", "API Integration"]
     }
   ],
+  "roleOverrides": {
+    "fpt-software": "Backend Developer"
+  },
   "projects": {
-    "zlp": {
-      "stack": "Next.js · Python · FastAPI · Pydantic · Java 17 · Spring Boot · Kafka · PostgreSQL · MongoDB · Auth0 · AWS",
-      "extraBullet": {
-        "after": 4,
-        "text": "Developed Python/FastAPI endpoints for warehouse status summaries and LLM-assisted operational insights, using Pydantic for request and response validation.",
-        "draftNote": "Draft: Python, FastAPI and Pydantic use in this project requires verification."
-      }
-    },
     "payment-gateway": {
       "stack": "Java 17 · Spring Boot · Python · Kafka · PostgreSQL · Redis · Docker · AWS",
       "extraBullet": {
