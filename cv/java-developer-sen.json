@@ -1,0 +1,19 @@
+{
+  "pdf": "Dang_Anh_Van_Senior_Java_Developer_CV.pdf",
+  "compactPrint": true,
+  "educationDate": "2016 – 2022",
+  "summary": "Results-driven Senior Java Backend Developer with <strong>8 years of experience</strong> architecting and delivering high-throughput distributed systems across <strong>healthcare, pharmaceutical logistics, and fintech</strong> domains. Deep expertise in event-driven architecture with Kafka, microservices design, and cloud-native deployment on AWS. Proven track record of owning complex modules end-to-end, driving API performance improvements, and mentoring junior engineers. Currently targeting a <strong>Senior or Technical Lead role</strong> to spearhead backend architecture decisions and scale robust, production-grade systems.",
+  "standaloneProjects": [
+    {
+      "id": "equipment-tracking",
+      "name": "Equipment Tracking System",
+      "date": "Jun 2018 – Dec 2018",
+      "description": "An internal web application enabling office staff to search shared equipment by asset code, check availability, and see who currently held each item. The system recorded equipment assignments and returns so staff could review an item’s history when reconciling inventory.",
+      "stack": "Java · Spring Boot · MySQL",
+      "bullets": [
+        "Implemented REST APIs to look up equipment, assign items to employees, and record returns.",
+        "Added validation to prevent assigning equipment that was already checked out and stored assignment and return records in MySQL."
+      ]
+    }
+  ]
+}

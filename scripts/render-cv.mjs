@@ -30,7 +30,7 @@ function renderSkills(groups, skillDescriptions) {
 }
 
 function renderProject(project, overrides = {}) {
-  const { name, description, bullets } = project;
+  const { name, date, description, bullets } = project;
   const { stack = project.stack, extraBullet } = overrides;
   const entries = bullets.map((text) => ({ text }));
   if (extraBullet) {
@@ -42,9 +42,13 @@ function renderProject(project, overrides = {}) {
       : '';
     return `<li>${escapeHtml(entry.text)}${note}</li>`;
   });
+  const nameMarkup = `<div class="project-name">${escapeHtml(name)}</div>`;
+  const heading = date
+    ? `<div class="exp-header">${nameMarkup}<div class="exp-date">${escapeHtml(date)}</div></div>`
+    : nameMarkup;
   return `
     <div class="project-block">
-      <div class="project-name">${escapeHtml(name)}</div>
+      ${heading}
       <div class="project-desc">${escapeHtml(description)}</div>
       <div class="project-tech"><span>Stack:</span> ${escapeHtml(stack)}</div>
       <ul class="bullet-list">
@@ -54,8 +58,13 @@ function renderProject(project, overrides = {}) {
 }
 
 function renderExperience(jobs, cv) {
-  const { projects: overrides = {}, leadingProjects = {}, roleOverrides = {} } = cv;
-  return jobs
+  const {
+    projects: overrides = {},
+    leadingProjects = {},
+    roleOverrides = {},
+    standaloneProjects = [],
+  } = cv;
+  const renderedJobs = jobs
     .map(({ id, role, date, company, projects }) => {
       const jobProjects = [...(leadingProjects[id] ?? []), ...projects];
       const renderedProjects = jobProjects.map((project) =>
@@ -73,6 +82,11 @@ function renderExperience(jobs, cv) {
     </div>`;
     })
     .join('\n');
+
+  return (
+    renderedJobs +
+    standaloneProjects.map((project) => renderProject(project, overrides[project.id])).join('')
+  );
 }
 
 export function renderCv({ template, experience, skillDescriptions }, cv, stylesheetPath) {
@@ -89,6 +103,7 @@ export function renderCv({ template, experience, skillDescriptions }, cv, styles
     summary,
     skills: renderSkills(cv.skills, skillDescriptions),
     experience: renderExperience(experience, cv),
+    educationDate: escapeHtml(cv.educationDate ?? '2019 – 2022'),
   };
   return template.replace(/\{\{(\w+)\}\}/g, (_, key) => fields[key]);
 }
