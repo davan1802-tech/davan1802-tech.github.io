@@ -103,6 +103,7 @@ export function renderCv({ template, experience, skillDescriptions }, cv, styles
     summary,
     skills: renderSkills(cv.skills, skillDescriptions),
     experience: renderExperience(experience, cv),
+    educationDate: escapeHtml(cv.educationDate ?? '2019 – 2022'),
   };
   return template.replace(/\{\{(\w+)\}\}/g, (_, key) => fields[key]);
 }
