@@ -6,6 +6,10 @@
     "enabled": true,
     "extends": "java"
   },
+  "java-developer-sen": {
+    "enabled": true,
+    "extends": "java"
+  },
   "python": {
     "enabled": true
   }
