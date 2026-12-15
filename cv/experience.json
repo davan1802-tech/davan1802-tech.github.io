@@ -12,6 +12,7 @@
         "bullets": [
           "Architected and delivered backend microservices for real-time package tracking across multi-warehouse pharmaceutical supply chains.",
           "Designed and documented REST APIs processing high-frequency warehouse scanning events, reducing downstream processing latency.",
+          "Built and integrated Next.js screens with Spring Boot REST APIs so warehouse staff could look up items, view movement history, and relocate stock.",
           "Optimized complex database queries across PostgreSQL and MongoDB, significantly improving item lookup and inventory reporting speed.",
           "Led sprint planning, feature breakdown, and effort estimation for a cross-functional development team."
         ],
