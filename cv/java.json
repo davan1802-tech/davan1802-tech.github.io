@@ -75,7 +75,7 @@
   "projects": {
     "zlp": {
       "extraBullet": {
-        "after": 4,
+        "after": 5,
         "text": "Integrated LLM-based services to assist in generating warehouse operation insights (e.g., anomaly detection suggestions, status summarization)."
       }
     }
