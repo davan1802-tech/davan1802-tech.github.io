@@ -229,7 +229,11 @@ body {
     top: 0.8mm;
 }
 
-.cert-list li .cert-year {
+.cert-list a {
+    color: inherit;
+}
+
+.cert-list li .cert-detail {
     display: block;
     font-size: 6.5pt;
     color: #7ab3d9;
@@ -530,7 +534,7 @@ body {
         font-size: 7pt;
     }
 
-    .cert-list li .cert-year {
+    .cert-list li .cert-detail {
         font-size: 7.25pt;
     }
 
